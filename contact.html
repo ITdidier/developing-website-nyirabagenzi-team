@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us | St Peter College of Shyogwe</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f4f7;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #0b5ed7;
+            padding: 15px;
+            text-align: center;
+            color: white;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1");
+            background-size: cover;
+            background-position: center;
+            height: 230px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 36px;
+        }
+
+        /* 📱 Phone Banner */
+        .phone-banner {
+            background-color: #0b5ed7;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        .phone-banner span {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Content */
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 40px;
+        }
+
+        .contact-box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-box h2 {
+            color: #0b5ed7;
+            text-align: center;
+        }
+
+        /* Form */
+        form {
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        button {
+            margin-top: 20px;
+            background-color: #0b5ed7;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #094bb5;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b5ed7;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>St Peter College of Shyogwe</h2>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>Contact Us</h1>
+    </header>
+
+    <!-- 📱 Mobile Phone Banner -->
+    <div class="phone-banner">
+        📞 Call Us Anytime: <span>+250 7xxx xxxx xx</span><br>
+        ✉️ Email: info@stpetercollege.rw
+    </div>
+
+    <!-- Contact Content -->
+    <div class="container">
+        <div class="contact-box">
+            <h2>Get in Touch</h2>
+
+            <form onsubmit="showMessage(event)">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 St Peter College of Shyogwe</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+            alert("Thank you for contacting St Peter College of Shyogwe. We will get back to you soon!");
+        }
+    </script>
+
+</body>
+</html>
